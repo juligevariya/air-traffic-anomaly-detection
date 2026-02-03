@@ -1,0 +1,8 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+folium
+boto3
+s3fs
+train_test_split
